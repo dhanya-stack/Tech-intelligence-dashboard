@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-05T09:41:37.777413+00:00",
+  "updated_at": "2026-12-06T09:23:09.579979+00:00",
   "stories": [
+    {
+      "title": "Has the best time to poach orders from TSMC arrived?",
+      "source": "36Kr",
+      "date": "2026-12-06T04:11:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yeVVtaGY5blNGMm1TUDRpQ3haVW9ZWEdOaUN1VEROeUpZcXVIdHQ2eHZ4WnNQZ3VaTEZzLW5xYXRWVWJNU0ZCcGhiZm9sX3lfdktz?oc=5",
+      "tags": [
+        "Foundries"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "summary": "",
+      "why": "Foundry capacity and process-node progress determine when new chip architectures can move from design into high-volume manufacturing."
+    },
+    {
+      "title": "Intel (INTC) Q2 Earnings Thursday; Up 163% YTD, Options Price 15% Swing",
+      "source": "TradingKey",
+      "date": "2026-12-05T17:43:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWHBrX2ZDYjRVWU5aZkFGZTZmdVR2NkRacGYxYlJINmc0ejNHdFlIUmc3c3QweTNvc2RkZ011TDdLcUhJU3lqSTNjdnVkbWM0N25id2JYMjZMY2lFcjFOWS1UeGpkUWpuS1RyN0VyaTRfdS1JdlQtTXZwSzhxa3ZkMGFNMWlIdzJWSWNRSnJ4dk9HZWJ3WE12UGx6UUYtR1hBaDd0OW1FRFQ1MGtwdDMtbTBHUXBnTVZYOFN5QkRSNnZULWhFd0pWOUNQOVNEZw?oc=5",
+      "tags": [
+        "Foundries",
+        "Business"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "summary": "",
+      "why": "Foundry capacity and process-node progress determine when new chip architectures can move from design into high-volume manufacturing."
+    },
+    {
+      "title": "Global semiconductor equipment sales jump 45%, China dependence falls to 34.7%",
+      "source": "BigGo Finance",
+      "date": "2026-12-05T11:55:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ncm9SZDNHZXdSQnBUQnRUNm00XzY4Mm02NzhZanpoeGQ3S1dnWGZQcGd2ekNlenE5aVhPOGRFOW1rSGJNZ3A2QllNRUFvanFSSUxxNWdKcnR5VkRwSUlPSE4xWm43RWZDWE9tNVljVVJyZURJc2c?oc=5",
+      "tags": [
+        "Equipment",
+        "Business"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "Equipment changes often reveal where chipmakers are encountering new process limits. They can signal upcoming inflections in etch, deposition, lithography, metrology or packaging."
+    },
     {
       "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
       "source": "Reuters",
@@ -23,6 +65,18 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHNhRDJETTVMNXp0aVdPS0phSk12eHBBY282aW11SFJoZEREdEVlTnZSM3VBOC1KREwxMXc0ZXFHamhBU3RWem1qSndBOFhycUVSUjNQTkhFRDBQdG1wdUJrajJWVVBpLU9jWEtfU1BHZE1CaGUwQ0hMWGYwUW1QTGxtdUozeTIxdmx0X0dXTEVScHl4WW1jd3BDcm92QUZpZDRMVDA1VWQ0VE11M3JYeDJpMWZOZmR4?oc=5",
       "tags": [
         "Manufacturing"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "This development may affect semiconductor technology roadmaps, capacity, supply chains or the economics of building next-generation chips."
+    },
+    {
+      "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+      "source": "SemiAnalysis",
+      "date": "2026-12-04T22:19:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNajE4YTl6ZF9pbjRHb0hsb0Y5cjZQc08xTDVhWXc4NnNzZFhYZzVHZnlmbFRqeGxselkxNDdmcjVSZTFPcFRkWUxzTFd6eFZUUlg4a2pTNkx4ZE4xYWg3QXVadi1FbUpSSWc0Yks1eUctWkpmNnpoaER6NWk5S3Jvd2l3?oc=5",
+      "tags": [
+        "Semiconductor"
       ],
       "companies": [],
       "summary": "",
@@ -156,6 +210,18 @@
       "why": "AI compute demand is reshaping semiconductor roadmaps across logic, memory, packaging, networking and fab investment."
     },
     {
+      "title": "What Sub-Sectors Are Still Missing in China's Domestic Semiconductor Equipment Industry?",
+      "source": "36氪",
+      "date": "2026-12-04T11:24:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaWVNmSF8tNkxSOFRmRjg2NEp4dE5KcGtRajlrV0M5eE4yVnFHLXFxdkNqTlEtUkZVeS1HaklFckJhT0wzd1VlVzdBbHpOazFLeUk0?oc=5",
+      "tags": [
+        "Equipment"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "Equipment changes often reveal where chipmakers are encountering new process limits. They can signal upcoming inflections in etch, deposition, lithography, metrology or packaging."
+    },
+    {
       "title": "Rush to Snap Up 100 EUV Lithography Machines? Musk’s Wafer Fab Unveils New Key Progress",
       "source": "36Kr",
       "date": "2026-12-04T08:54:03+00:00",
@@ -168,6 +234,18 @@
       "companies": [],
       "summary": "",
       "why": "Equipment changes often reveal where chipmakers are encountering new process limits. They can signal upcoming inflections in etch, deposition, lithography, metrology or packaging."
+    },
+    {
+      "title": "Chip Industry Week In Review",
+      "source": "Semiconductor Engineering",
+      "date": "2026-12-04T08:33:56+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVkdGWXRjZFhoRlB1bTBMbVRqRlUzNllqdklpU01JamdsaVJXM3RwMFhRVlRvNGpkRmxQcDI0U1FTUEpzYUpwdmtPUGxnSTMyamQ5eUZVNG5NNmVmRnNCaTVXeDVOM3BEU1lzY3pn?oc=5",
+      "tags": [
+        "Semiconductor"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "This development may affect semiconductor technology roadmaps, capacity, supply chains or the economics of building next-generation chips."
     },
     {
       "title": "Cleanova expands semiconductor manufacturing capacity",
@@ -532,6 +610,19 @@
       "why": "This development may affect semiconductor technology roadmaps, capacity, supply chains or the economics of building next-generation chips."
     },
     {
+      "title": "High Bandwidth Memory (HBM) Market to Reach $157.42 Billion",
+      "source": "openPR.com",
+      "date": "2026-12-02T10:00:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOHpkV1ZHLUR5QkkwbFBPbjJ0OGI3U3BJQnFKUmtMQWZELUdXUVg2QjBzSFRSNXFsU0JxMldXbTBSRUlOM1l4X2VfWXhrOE9mNnBvU05DT1pPWXBnRFprZk5iVUdZNUc5U1ZnRi1nSnNnQ0dCSElqZHdUendnXzBVamJ3TUF6SXBrSXEzVVJKQjFTMEVyWHVV?oc=5",
+      "tags": [
+        "Memory",
+        "Business"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "AI accelerators are increasingly memory-bound, so HBM/DRAM/NAND capacity, architecture and process advances can materially affect system performance and the semiconductor equipment cycle."
+    },
+    {
       "title": "U.S. MATCH Act Blocks Semiconductor Equipment Repair to China",
       "source": "조선일보",
       "date": "2026-12-02T06:25:55+00:00",
@@ -629,6 +720,18 @@
       "source": "Jon Peddie",
       "date": "2026-12-01T17:49:31+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmZmZmV2MGRfZXFYTHRHVUF6WWxKbmQ1WDhjem9fajBHVktjZHRiejh5NlRJREtNMDVIMmx6Tm1Hcl9Db19sa1FNNHRaNXBvMnlwZGw3Z05pWEZqUlVUTS1GTGl4NnJDWEZoeGo0WDdZTWswR3JrQ0x4dGxYWF9fWlVjcUdPX0N4?oc=5",
+      "tags": [
+        "AI & Compute"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "AI compute demand is reshaping semiconductor roadmaps across logic, memory, packaging, networking and fab investment."
+    },
+    {
+      "title": "The 10 Hottest AI Chips Of 2026",
+      "source": "CRN",
+      "date": "2026-12-01T15:35:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFRia1dOZzNIZTB5Z2N4MzU1WjVpR2U1TVNYOElnR2dfa1JIaHJJbjBrQmlIa2NjY1B6Rk04Vy1uZHNWRERFcTdnTkFhMXVEWVhvNEh6QXNwR2xnOW9vbFZYTmZUMUg3WGxTaUhDWFJSY2FnLU92WUVfLXNpZEloZEFRV1kyYnVFeWItcw?oc=5",
       "tags": [
         "AI & Compute"
       ],
@@ -895,6 +998,18 @@
       ],
       "summary": "",
       "why": "Foundry capacity and process-node progress determine when new chip architectures can move from design into high-volume manufacturing."
+    },
+    {
+      "title": "Tracking CHIPS and Science Act awards",
+      "source": "Manufacturing Dive",
+      "date": "2026-11-30T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMk1ETzdLLXp3Z19hM0hvS21talpEUUMzNnNOMHpUczJGUndUSjI4ZXd0X3lRRWlNYnZrQWYyaUJzZFdLVXNkLWpYN1FGdUhQYVl2MUR5MkNpRTlOWkJXeDJDelh1WW9aQmdmdW5LQkdNS205aHZoOUF0MHpXS0pucVAwZWNjWXoydHQ4bWZ3STg5N3k2c0pmRVJtbExnaG8zZ3owTDVlMA?oc=5",
+      "tags": [
+        "Manufacturing"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "This development may affect semiconductor technology roadmaps, capacity, supply chains or the economics of building next-generation chips."
     },
     {
       "title": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
@@ -1296,6 +1411,19 @@
       "why": "AI accelerators are increasingly memory-bound, so HBM/DRAM/NAND capacity, architecture and process advances can materially affect system performance and the semiconductor equipment cycle."
     },
     {
+      "title": "Huawei’s Next Big AI Move: HBM Workaround",
+      "source": "EE Times",
+      "date": "2026-11-27T08:57:41+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80RDZKUWwzSllURDd5VE1jOE1iWkEzcEFuclRxeXJRSldWV0tEVGozaTRkeTNVWHhuR2pUYzRBTWhyTlo1YzhNWS0zMlZqc3VWZEdLQWxJN3VLUUJKWkJWcFRjc2ozNjNCSGdWOTVCVjY?oc=5",
+      "tags": [
+        "Memory",
+        "AI & Compute"
+      ],
+      "companies": [],
+      "summary": "",
+      "why": "AI accelerators are increasingly memory-bound, so HBM/DRAM/NAND capacity, architecture and process advances can materially affect system performance and the semiconductor equipment cycle."
+    },
+    {
       "title": "AI Semiconductor Supply Chain Explained: Nvidia, TSMC, ASML, Micron and SK Hynix",
       "source": "MEXC",
       "date": "2026-11-27T08:00:00+00:00",
@@ -1523,143 +1651,6 @@
       ],
       "summary": "",
       "why": "AI compute demand is reshaping semiconductor roadmaps across logic, memory, packaging, networking and fab investment."
-    },
-    {
-      "title": "Nvidia's AI Ecosystem Monopoly Shows Cracks as OpenAI, Anthropic Shift to AMD and In-House Chips",
-      "source": "BigGo Finance",
-      "date": "2026-11-26T04:15:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wN2FLWUM3akRJTnpHaXowME9TQ0pSOUw3SFo3UmRLajQwRFE3WTR3Z3hQZnNtM0FRWHZzeGdQR0ZpdUs5Rk5FX0tjeUZQTENDWUhNTG01TWE5VXd0SjBjUkJJSmxIUG15bXB2dl9QdFlYMm5Xc0E?oc=5",
-      "tags": [
-        "AI & Compute"
-      ],
-      "companies": [
-        "NVIDIA",
-        "AMD"
-      ],
-      "summary": "",
-      "why": "AI compute demand is reshaping semiconductor roadmaps across logic, memory, packaging, networking and fab investment."
-    },
-    {
-      "title": "AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3",
-      "source": "shattered.io",
-      "date": "2026-11-26T02:14:31+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVY3VkJrY1d2VFhES2NoWkRSTEFUMTZzYkRMSjF0Ml9Ga2JIaHl6akJrXzZLa3ltUG8zbE1BSmEyazd2UmtQN0IyZlhsOXM5OGxXTUM5c2ExRHYwZjlneVlMdU1GeTdGdWJRM0lTRS16RmhwUHpkdUVRNm1LZmx3XzhMT0w?oc=5",
-      "tags": [
-        "AI & Compute",
-        "Foundries",
-        "Business"
-      ],
-      "companies": [
-        "TSMC"
-      ],
-      "summary": "",
-      "why": "Foundry capacity and process-node progress determine when new chip architectures can move from design into high-volume manufacturing."
-    },
-    {
-      "title": "The Latest News In Lithography",
-      "source": "Semiecosystem",
-      "date": "2026-11-26T01:32:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EcnJkNEZ0VFpYOUx5M1l5cVk5TmIwOHZydzVBb0pCNGdmdzJOdHJBTUdscTBOLUpYVXFFQlNGMkNyc3k5ZExCZmFKdkpEVXhoS1ZqSzRaTFg4MXNlczQ3UHBPY3RnUlhyRGFuak9nT1ctMk5sT0lucA?oc=5",
-      "tags": [
-        "Manufacturing"
-      ],
-      "companies": [],
-      "summary": "",
-      "why": "This development may affect semiconductor technology roadmaps, capacity, supply chains or the economics of building next-generation chips."
-    },
-    {
-      "title": "Global Pure Foundry Market Share: Quarterly",
-      "source": "Counterpoint Research",
-      "date": "2026-11-25T23:47:14+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORDdQWldzVUpIZDdpYmE4TWhIVDE1SnRCaEdPcG82dmFOaWoyOXVjdGhZeFhVRmdqOFN1S2xWaXBfNi1PaGFDRXZsRU1HQ0NmS0VsMWowQ19pUXgyOER3bE8wSk02SmlIeW5LSzlOZFFnYXpzd3ZwdVhoUTByeWlvcDN2SF9VNl9KWUE3a3NSUQ?oc=5",
-      "tags": [
-        "Foundries",
-        "Research",
-        "Business"
-      ],
-      "companies": [],
-      "summary": "",
-      "why": "Foundry capacity and process-node progress determine when new chip architectures can move from design into high-volume manufacturing."
-    },
-    {
-      "title": "Why My Analysis Points to Nearly 40% Semiconductor Equipment Growth in 2026",
-      "source": "24/7 Wall St.",
-      "date": "2026-11-25T23:42:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenFkazUxN0xlZEhsbjhEaTRtOHNjbjY4S3VCeHlTaWRzTjU5QU5tNm9BQzdNZzA2by1SX2VTRW45aURJald1VTh3UVB2V0hGMGw1Z0lNY2RzV292em9QT242aHg0WEpaMTdLMDFaV2UzcnFQbXMwSVJqV3VPYnF4Qi1kcVRtNHNfZjd4d1FzX21HVGctWlZPVC1FalVoLWR6VzZiVV9yZFJjbDRReWppMTRWXzBRRUh6TkE?oc=5",
-      "tags": [
-        "Equipment"
-      ],
-      "companies": [],
-      "summary": "",
-      "why": "Equipment changes often reveal where chipmakers are encountering new process limits. They can signal upcoming inflections in etch, deposition, lithography, metrology or packaging."
-    },
-    {
-      "title": "The Nvidia Scandal Set Off a Chip Crackdown in Congress. Which Stocks Are Most at Risk?",
-      "source": "The Globe and Mail",
-      "date": "2026-11-25T23:19:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOOFZqNW5uQXlvUWpQVDdxTDZPbFluZmtuM1ZHRG1HRzRKVUxMUWlHX3dhZnBFbmZ4T3NDREhsbk5iX2xVQmFBMThoMUJIQ0g4eXIyZFZJaG00UWdJcXlhdFgzanhGcjJYaDJ4WmNkSDZ3U01jb2JiTmY4ZXVaNkljcjlxaDFXcjI3MTBXX1dKRWFYbWNHSW5GVl8zNUYzb3g5UEdEZ2FPUU5NeklPZUcxT2F5VGJ4WDNvdTItU0JIVXlDVWczWHYyUlR2cmxzcEFzdWxkU0NmOWJqdXQtUE9mdm5SeHhmSk9PSS1lOGR3NW43TndkTnNHNWlZRndqTHc?oc=5",
-      "tags": [
-        "AI & Compute"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "summary": "",
-      "why": "AI compute demand is reshaping semiconductor roadmaps across logic, memory, packaging, networking and fab investment."
-    },
-    {
-      "title": "Taiwan Semiconductor Manufacturing Co. | History, Leadership, Technologies, & Facts",
-      "source": "Britannica",
-      "date": "2026-11-25T22:56:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qcmkzWDFJem9aNjFJODBRVml5UUxNcWk5eXQ1bU41bUFiUG9LMFVHYWpnVi00Q0ZHSUZnTlpSTUdSVTMxUXpQcFUyMHVmLVVCMG96NldrdkU0bExZMW1RWlpyVU80Y2R0N29KejlpNWIweUVVRUxGUUtR?oc=5",
-      "tags": [
-        "Manufacturing"
-      ],
-      "companies": [],
-      "summary": "",
-      "why": "This development may affect semiconductor technology roadmaps, capacity, supply chains or the economics of building next-generation chips."
-    },
-    {
-      "title": "South Korea's Chip Sector Bets on 'New HBM' in Bid to Boost AI Token Efficiency 100-Fold by 2035",
-      "source": "BigGo Finance",
-      "date": "2026-11-25T21:55:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SWlJ4Q2FlVzZTSU1XVmlKanMyZ3otNzU1eHh6VDZKdy1kSFhEdVpJTjJNdEhYTEFtVXk2SU9fdlZtbHVIOThJTkpVTE9PbnBhYUFicVM2UnBTUmpnMkR5Y2hET1U5SnY4RGxmOXR5NVlTa2gtNnc?oc=5",
-      "tags": [
-        "Memory",
-        "AI & Compute"
-      ],
-      "companies": [],
-      "summary": "",
-      "why": "AI accelerators are increasingly memory-bound, so HBM/DRAM/NAND capacity, architecture and process advances can materially affect system performance and the semiconductor equipment cycle."
-    },
-    {
-      "title": "Trump to visit TSMC in Phoenix as chip giant weighs expansion",
-      "source": "The Business Journals",
-      "date": "2026-11-25T20:36:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU09HYnAtZFpReXAwY3ZiZXpHOFpISEFXcUpEQkxTLUpXWVZSMmx4bHFXc3hmU01JRTRRMzRTU05vZEJ1QXEyWUFFVG91U2NEcmZNempTdmpvMk1yRGV4em82anpVMFU0aUEtNGQwb1pVblFtenBCejFKUmEwUXNJMnBwYW92N1R4NXB1R0stdDFPNDdqb1hLZnNRMnFxdnBidVQxckNPMlc?oc=5",
-      "tags": [
-        "Foundries"
-      ],
-      "companies": [
-        "TSMC"
-      ],
-      "summary": "",
-      "why": "Foundry capacity and process-node progress determine when new chip architectures can move from design into high-volume manufacturing."
-    },
-    {
-      "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing",
-      "source": "US News Money",
-      "date": "2026-11-25T17:40:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFZQW0zOUM3ZVhtZy1HVEZmbXBSdlFubi1OYWFjSktBMEdlaks0NU84UmJaSTlyMF9tZkU0dERkdURhTzN2VVd0RkFhem15Q21POEpacUllc3p2cnZpRjdMRzV4ell1WGx0enhHc29IaVdHNE9hWjFoRDczY1l6ckwzLUJ0WFp2aGx1SGJOTkpycVRReVN0YVA5c2ZDMGxT?oc=5",
-      "tags": [
-        "AI & Compute",
-        "Foundries"
-      ],
-      "companies": [
-        "Intel"
-      ],
-      "summary": "",
-      "why": "Foundry capacity and process-node progress determine when new chip architectures can move from design into high-volume manufacturing."
     }
   ],
   "companies": [
